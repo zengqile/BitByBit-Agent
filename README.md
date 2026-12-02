@@ -18,6 +18,15 @@ v0-echo  ──▶  v1-memory  ──▶  v2-tools  ──▶  v3-loop
 | [v2-tools](v2-tools) | 工具调用 | 动作 = 注册表 → 选择 → 调用 → 观察 |
 | [v3-loop](v3-loop) | 循环控制 | 智能 = 规划 → 行动 → 观察 → 再决定 |
 
+## 四个版本长什么样
+
+| | |
+|---|---|
+| ![v0-echo](docs/screenshots/v0.png) | ![v1-memory](docs/screenshots/v1.png) |
+| **v0**：一条链路，问什么复读什么 | **v1**：侧栏把记忆拆成"短期对话 / 长期画像 / 拼给模型的上下文" |
+| ![v2-tools](docs/screenshots/v2.png) | ![v3-loop](docs/screenshots/v3.png) |
+| **v2**：工具卡插在回答里，能看见"调了什么、返回什么、花了多久" | **v3**：每一步的「决定 / 观察」都在流里，一句话三件事走三步 |
+
 ## 为什么这么拆
 
 因为 agent 的复杂度不是"功能多"，而是**机制叠机制**：
