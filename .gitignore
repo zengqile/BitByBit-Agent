@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+.venv/
+dist/
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地杂项
+.shots/
+*.log
